@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>ERP 會計系統 - 損益表</title>
+    <style>
+        body { font-family: sans-serif; background: #f8f9fa; padding: 40px; color: #333; }
+        .container { max-width: 700px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        h2 { text-align: center; margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th { background: #212529; color: white; padding: 12px; text-align: left; }
+        td { padding: 12px; border-bottom: 1px solid #dee2e6; }
+        .text-end { text-align: right; }
+        .text-success { color: #198754; font-weight: bold; }
+        .text-danger { color: #dc3545; font-weight: bold; }
+        .table-warning { background: #fff3cd; font-weight: bold; font-size: 18px; }
+        .btn-group { text-align: center; margin-top: 30px; }
+        .btn { display: inline-block; padding: 8px 16px; margin: 0 5px; text-decoration: none; border-radius: 4px; font-size: 14px; background: #6c757d; color: white; }
+        .btn-primary { background: #0d6efd; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>損益表 (Income Statement)</h2>
+        <p style="text-align: center; color: #666; font-size: 14px; margin-top: -10px;">期間：本期累計 (本機離線優化版)</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>科目編號</th>
+                    <th>會計科目</th>
+                    <th class="text-end">金額 (TWD)</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in report_data %}
+                <tr>
+                    <td>{{ row.code }}</td>
+                    <td>{{ row.name }}</td>
+                    <td class="text-end {% if row.balance >= 0 %}text-success{% else %}text-danger{% endif %}">
+                        {{ row.balance }}
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="3" style="text-align: center; color: #999;">本期暫無損益類科目發生額。</td>
+                </tr>
+                {% endfor %}
+                <tr class="table-warning">
+                    <td colspan="2">本期淨利 / (淨損) (Net Income)</td>
+                    <td class="text-end {% if net_income >= 0 %}text-success{% else %}text-danger{% endif %}">
+                        {{ net_income }}
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="btn-group">
+            <a href="/report/balance-sheet/" class="btn btn-primary">切換至資產負債表</a>
+            <a href="/admin/" class="btn">返回管理後台</a>
+        </div>
+    </div>
+</body>
+</html>

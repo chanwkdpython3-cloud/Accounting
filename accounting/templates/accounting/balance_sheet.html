@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>ERP 會計系統 - 資產負債表</title>
+    <style>
+        body { font-family: sans-serif; background: #f8f9fa; padding: 40px; color: #333; }
+        .container { max-width: 1000px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        h2, p { text-align: center; }
+        .alert-success { background: #d1e7dd; color: #0f5132; padding: 15px; border-radius: 4px; text-align: center; margin-bottom: 20px; font-weight: bold; }
+        .row { display: flex; gap: 30px; margin-top: 20px; }
+        .col { flex: 1; }
+        h4 { background: #212529; color: white; padding: 10px; margin-top: 0; border-radius: 4px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { padding: 10px; border-bottom: 1px solid #dee2e6; text-align: left; }
+        .text-end { text-align: right; }
+        .text-success { color: #198754; font-weight: bold; }
+        .text-primary { color: #0d6efd; font-weight: bold; }
+        .fw-bold { font-weight: bold; }
+        .table-secondary { background: #efefef; font-weight: bold; }
+        .btn-group { text-align: center; margin-top: 30px; }
+        .btn { display: inline-block; padding: 8px 16px; margin: 0 5px; text-decoration: none; border-radius: 4px; font-size: 14px; background: #6c757d; color: white; }
+        .btn-primary { background: #0d6efd; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>資產負債表 (Balance Sheet)</h2>
+        <p style="color: #666; font-size: 14px;">特定基準日結算 (本機離線優化版)</p>
+
+        {% if is_bs_balanced %}
+        <div class="alert-success">🎉 恆等式檢核通過：資產 ＝ 負債 ＋ 權益！</div>
+        {% endif %}
+
+        <div class="row">
+            <!-- 左半部 -->
+            <div class="col">
+                <h4>資產 (Assets)</h4>
+                <table>
+                    <thead><tr><th>科目</th><th class="text-end">金額</th></tr></thead>
+                    <tbody>
+                        {% for row in asset_data %}
+                        <tr><td>{{ row.code }} {{ row.name }}</td><td class="text-end text-success">{{ row.balance }}</td></tr>
+                        {% empty %}
+                        <tr><td colspan="2" style="text-align:center; color:#999;">無資產資料</td></tr>
+                        {% endfor %}
+                        <tr class="table-secondary"><td>資產總計</td><td class="text-end">{{ total_assets }}</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- 右半部 -->
+            <div class="col">
+                <h4>負債與權益 (Liabilities & Equity)</h4>
+                <table>
+                    <thead><tr><th>科目</th><th class="text-end">金額</th></tr></thead>
+                    <tbody>
+                        <tr style="background:#f1f1f1;"><td colspan="2" class="fw-bold">負債與權益明細</td></tr>
+                        <tr><td style="padding-left:20px; color:#666;">（結轉）本期淨利</td><td class="text-end text-primary">{{ net_income }}</td></tr>
+                        <tr class="table-secondary"><td>負債與權益總計</td><td class="text-end">{{ grand_total_equity_and_liabilities }}</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="btn-group">
+            <a href="/report/trial-balance/" class="btn btn-primary">試算平衡表</a>
+            <a href="/admin/" class="btn">返回管理後台</a>
+        </div>
+    </div>
+</body>
+</html>
