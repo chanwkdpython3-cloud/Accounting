@@ -98,8 +98,8 @@ def balance_sheet_view(request):
 
     asset_data = []
     if total_assets != 0:
-        asset_data.append({'code': '1XXX', 'name': '流動與固定資產總額', 'balance': total_assets})
-
+        asset_data.append({'code': '    ', 'name': '流動與固定資產總額', 'balance': total_assets})
+        #asset_data.append({'code': '1XXX', 'name': '流動與固定資產總額', 'balance': total_assets})
     grand_total_equity_and_liabilities = total_liabilities + total_equity + net_income
 
     context = {
