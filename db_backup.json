@@ -1,0 +1,1100 @@
+[
+{
+    "model": "accounting.account",
+    "pk": 102,
+    "fields": {
+        "code": "1001",
+        "name": "庫存現金",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 103,
+    "fields": {
+        "code": "1002",
+        "name": "銀行支票帳戶",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 104,
+    "fields": {
+        "code": "1003",
+        "name": "銀行儲蓄帳戶",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 105,
+    "fields": {
+        "code": "1004",
+        "name": "網路儲蓄帳戶",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 106,
+    "fields": {
+        "code": "1005",
+        "name": "零用金帳戶",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 107,
+    "fields": {
+        "code": "1006",
+        "name": "信用卡帳戶",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 108,
+    "fields": {
+        "code": "1007",
+        "name": "微信帳戶",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 109,
+    "fields": {
+        "code": "1008",
+        "name": "支付寶帳戶",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 110,
+    "fields": {
+        "code": "1015",
+        "name": "其它貨幣資金",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 111,
+    "fields": {
+        "code": "1101",
+        "name": "交易性金融資產",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 112,
+    "fields": {
+        "code": "1121",
+        "name": "應收票據",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 113,
+    "fields": {
+        "code": "1122",
+        "name": "應收帳款",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 114,
+    "fields": {
+        "code": "1123",
+        "name": "預付帳款",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 115,
+    "fields": {
+        "code": "1131",
+        "name": "應收股利",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 116,
+    "fields": {
+        "code": "1132",
+        "name": "應收利息",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 117,
+    "fields": {
+        "code": "1231",
+        "name": "其它應收款",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 118,
+    "fields": {
+        "code": "1241",
+        "name": "壞帳準備",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 119,
+    "fields": {
+        "code": "1321",
+        "name": "代理業務資產",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 120,
+    "fields": {
+        "code": "1401",
+        "name": "材料採購",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 121,
+    "fields": {
+        "code": "1402",
+        "name": "在途物資",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 122,
+    "fields": {
+        "code": "1403",
+        "name": "原料",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 123,
+    "fields": {
+        "code": "1404",
+        "name": "材料成本差異",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 124,
+    "fields": {
+        "code": "1406",
+        "name": "庫存商品",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 125,
+    "fields": {
+        "code": "1407",
+        "name": "發出商品",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 126,
+    "fields": {
+        "code": "1410",
+        "name": "商品進銷差價",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 127,
+    "fields": {
+        "code": "1411",
+        "name": "委託加工物資",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 128,
+    "fields": {
+        "code": "1412",
+        "name": "包裝物及低值易耗品",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 129,
+    "fields": {
+        "code": "1474",
+        "name": "合約資產減損準備",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 130,
+    "fields": {
+        "code": "1476",
+        "name": "合約履約成本減損準備",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 131,
+    "fields": {
+        "code": "1461",
+        "name": "存貨跌價準備",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 132,
+    "fields": {
+        "code": "1501",
+        "name": "待攤費用",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 133,
+    "fields": {
+        "code": "1521",
+        "name": "持有至到期投資",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 134,
+    "fields": {
+        "code": "1522",
+        "name": "持有至到期投資減損準備",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 135,
+    "fields": {
+        "code": "1523",
+        "name": "可供出售金融資產",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 136,
+    "fields": {
+        "code": "1524",
+        "name": "長期股權投資",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 137,
+    "fields": {
+        "code": "1525",
+        "name": "長期股權投資減損準備",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 138,
+    "fields": {
+        "code": "1526",
+        "name": "投資性房地產",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 139,
+    "fields": {
+        "code": "1531",
+        "name": "長期應收款項",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 140,
+    "fields": {
+        "code": "1541",
+        "name": "未實現融資收益",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 141,
+    "fields": {
+        "code": "1601",
+        "name": "固定資產",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 142,
+    "fields": {
+        "code": "1602",
+        "name": "累計折舊",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 143,
+    "fields": {
+        "code": "1603",
+        "name": "固定資產減損準備",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 144,
+    "fields": {
+        "code": "1604",
+        "name": "在建工程",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 145,
+    "fields": {
+        "code": "1605",
+        "name": "工程物資",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 146,
+    "fields": {
+        "code": "1606",
+        "name": "固定資產清理",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 147,
+    "fields": {
+        "code": "1701",
+        "name": "無形資產",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 148,
+    "fields": {
+        "code": "1702",
+        "name": "累計攤銷",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 149,
+    "fields": {
+        "code": "1703",
+        "name": "無形資產減損準備",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 150,
+    "fields": {
+        "code": "1711",
+        "name": "商譽",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 151,
+    "fields": {
+        "code": "1801",
+        "name": "長期待攤費用",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 152,
+    "fields": {
+        "code": "1811",
+        "name": "遞延所得資產",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 153,
+    "fields": {
+        "code": "1901",
+        "name": "待處理財產損益",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 154,
+    "fields": {
+        "code": "1473",
+        "name": "合約資產",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 155,
+    "fields": {
+        "code": "1475",
+        "name": "合約履約成本",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 156,
+    "fields": {
+        "code": "1477",
+        "name": "合約取得成本",
+        "category": "資產類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 157,
+    "fields": {
+        "code": "2001",
+        "name": "短期借款",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 158,
+    "fields": {
+        "code": "2101",
+        "name": "交易性金融負債",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 159,
+    "fields": {
+        "code": "2201",
+        "name": "應付票據",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 160,
+    "fields": {
+        "code": "2202",
+        "name": "應付帳款",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 161,
+    "fields": {
+        "code": "2205",
+        "name": "預收帳款",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 162,
+    "fields": {
+        "code": "2211",
+        "name": "應付職工薪酬",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 163,
+    "fields": {
+        "code": "2221",
+        "name": "應繳稅費",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 164,
+    "fields": {
+        "code": "2231",
+        "name": "應付股利",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 165,
+    "fields": {
+        "code": "2232",
+        "name": "應付利息",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 166,
+    "fields": {
+        "code": "2241",
+        "name": "其他應付款",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 167,
+    "fields": {
+        "code": "2314",
+        "name": "代理業務負債",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 168,
+    "fields": {
+        "code": "2401",
+        "name": "預提費用",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 169,
+    "fields": {
+        "code": "2411",
+        "name": "預計負債",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 170,
+    "fields": {
+        "code": "2501",
+        "name": "遞延收益",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 171,
+    "fields": {
+        "code": "2601",
+        "name": "長期借款",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 172,
+    "fields": {
+        "code": "2602",
+        "name": "長期債券",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 173,
+    "fields": {
+        "code": "2801",
+        "name": "長期應付款項",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 174,
+    "fields": {
+        "code": "2802",
+        "name": "未確認融資費用",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 175,
+    "fields": {
+        "code": "2811",
+        "name": "專案應付款",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 176,
+    "fields": {
+        "code": "2901",
+        "name": "遞延所得稅負債",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 177,
+    "fields": {
+        "code": "3101",
+        "name": "衍生工具",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 178,
+    "fields": {
+        "code": "3201",
+        "name": "套期工具",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 179,
+    "fields": {
+        "code": "3202",
+        "name": "被套期項目",
+        "category": "負債類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 180,
+    "fields": {
+        "code": "4001",
+        "name": "實收資本",
+        "category": "權益類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 181,
+    "fields": {
+        "code": "4002",
+        "name": "資本公積",
+        "category": "權益類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 182,
+    "fields": {
+        "code": "4101",
+        "name": "盈餘公積",
+        "category": "權益類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 183,
+    "fields": {
+        "code": "4103",
+        "name": "本年利潤",
+        "category": "權益類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 184,
+    "fields": {
+        "code": "4104",
+        "name": "利潤分配",
+        "category": "權益類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 185,
+    "fields": {
+        "code": "4201",
+        "name": "庫存股",
+        "category": "權益類",
+        "statement_type": "資產負債表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 186,
+    "fields": {
+        "code": "5001",
+        "name": "生產成本",
+        "category": "成本類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 187,
+    "fields": {
+        "code": "5101",
+        "name": "製造費用",
+        "category": "成本類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 188,
+    "fields": {
+        "code": "5201",
+        "name": "勞務成本",
+        "category": "成本類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 189,
+    "fields": {
+        "code": "5301",
+        "name": "研發支出",
+        "category": "成本類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 190,
+    "fields": {
+        "code": "6001",
+        "name": "銷貨收入",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 191,
+    "fields": {
+        "code": "6051",
+        "name": "其他業務收入",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 192,
+    "fields": {
+        "code": "6101",
+        "name": "公允價值變動損益",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 193,
+    "fields": {
+        "code": "6111",
+        "name": "投資收益",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 194,
+    "fields": {
+        "code": "6201",
+        "name": "攤回保險責任準",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 195,
+    "fields": {
+        "code": "6401",
+        "name": "銷貨成本",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 196,
+    "fields": {
+        "code": "6402",
+        "name": "其他業務成本",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 197,
+    "fields": {
+        "code": "6403",
+        "name": "稅金及附加",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 198,
+    "fields": {
+        "code": "6601",
+        "name": "銷售費用",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 199,
+    "fields": {
+        "code": "6602",
+        "name": "管理費用",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 200,
+    "fields": {
+        "code": "6603",
+        "name": "研發費用",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 201,
+    "fields": {
+        "code": "6604",
+        "name": "財務費用",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.account",
+    "pk": 203,
+    "fields": {
+        "code": "6701",
+        "name": "營業外支出",
+        "category": "損益類",
+        "statement_type": "損益表"
+    }
+},
+{
+    "model": "accounting.journalentry",
+    "pk": 9,
+    "fields": {
+        "voucher_no": "JV2606-0001",
+        "date": "2026-06-03",
+        "narration": "",
+        "is_posted": true,
+        "journal_type": "GENERAL"
+    }
+},
+{
+    "model": "accounting.journalentry",
+    "pk": 10,
+    "fields": {
+        "voucher_no": "JV2606-0002",
+        "date": "2026-06-10",
+        "narration": "",
+        "is_posted": true,
+        "journal_type": "GENERAL"
+    }
+},
+{
+    "model": "accounting.journalline",
+    "pk": 12,
+    "fields": {
+        "entry": 9,
+        "account": 102,
+        "debit": "100000.00",
+        "credit": "0.00",
+        "line_desc": ""
+    }
+},
+{
+    "model": "accounting.journalline",
+    "pk": 13,
+    "fields": {
+        "entry": 9,
+        "account": 104,
+        "debit": "200000.00",
+        "credit": "0.00",
+        "line_desc": ""
+    }
+},
+{
+    "model": "accounting.journalline",
+    "pk": 14,
+    "fields": {
+        "entry": 9,
+        "account": 180,
+        "debit": "0.00",
+        "credit": "300000.00",
+        "line_desc": ""
+    }
+},
+{
+    "model": "accounting.journalline",
+    "pk": 15,
+    "fields": {
+        "entry": 10,
+        "account": 113,
+        "debit": "200000.00",
+        "credit": "0.00",
+        "line_desc": ""
+    }
+},
+{
+    "model": "accounting.journalline",
+    "pk": 16,
+    "fields": {
+        "entry": 10,
+        "account": 141,
+        "debit": "400000.00",
+        "credit": "0.00",
+        "line_desc": ""
+    }
+},
+{
+    "model": "accounting.journalline",
+    "pk": 17,
+    "fields": {
+        "entry": 10,
+        "account": 180,
+        "debit": "0.00",
+        "credit": "600000.00",
+        "line_desc": ""
+    }
+}
+]
